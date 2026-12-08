@@ -1,0 +1,10 @@
+.git
+.github
+bin
+tmp
+charts
+config
+dashboards
+docs
+test
+tools
