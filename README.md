@@ -95,6 +95,7 @@ troubleshooting.
 ## Development
 
 ```sh
+make tools       # build the pinned CLI tools (helm, helm-docs, kind, controller-gen, setup-envtest) into bin/tools
 make test        # unit tests (race)
 make envtest     # controller tests against a test apiserver
 make e2e         # kind-based end-to-end (isolated kubeconfig)

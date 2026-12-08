@@ -1,6 +1,6 @@
 module github.com/josegonzalez/memory-leak-reloader
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.9
