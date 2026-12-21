@@ -119,11 +119,10 @@ datasources, credentials, notifications, and troubleshooting guides.
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | josegonzalez |  |  |
 
 ## Source Code
 
 * <https://github.com/josegonzalez/memory-leak-reloader>
-
